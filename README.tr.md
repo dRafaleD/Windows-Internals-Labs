@@ -40,6 +40,7 @@ Windows'un iç yapısını sıfırdan tanımak için hazırlanan **26 günlük i
 | 30 | FILETIME Little-Endian Kayıt Çözümleme | [Türkçe](labs/30-filetime-little-endian-record-decoding/notes.tr.md) · [English](labs/30-filetime-little-endian-record-decoding/notes.md) | [lab.py](labs/30-filetime-little-endian-record-decoding/lab.py) |
 | 31 | FILETIME High/Low Word Birleştirme | [Türkçe](labs/31-filetime-high-low-word-reconstruction/notes.tr.md) · [English](labs/31-filetime-high-low-word-reconstruction/notes.md) | [lab.py](labs/31-filetime-high-low-word-reconstruction/lab.py) |
 | 32 | FILETIME Tam Fark Hesabı ve Saat Belirsizliği | [Türkçe](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.tr.md) · [English](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.md) | [lab.py](labs/32-filetime-exact-deltas-and-clock-ambiguity/lab.py) |
+| 33 | FILETIME Zaman Aralığı Sırası ve Örtüşme | [Türkçe](labs/33-filetime-interval-order-and-overlap/notes.tr.md) · [English](labs/33-filetime-interval-order-and-overlap/notes.md) | [lab.py](labs/33-filetime-interval-order-and-overlap/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -78,8 +79,7 @@ Windows-Internals-Labs/
 
 Temel 15 günün ardından WinDbg, PE loader ayrıntıları, bellek adli bilişimi, Win32 API ve kontrollü ETW deneylerine geçilebilir.
 
-
 ## En yeni lab
 
-- **Gün 32 — FILETIME Tam Fark Hesabı ve Saat Belirsizliği**
-- [Türkçe notlar](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.tr.md) · [English notes](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.md) · [Python uygulaması](labs/32-filetime-exact-deltas-and-clock-ambiguity/lab.py)
+- **Gün 33 — FILETIME Zaman Aralığı Sırası ve Örtüşme**
+- [Türkçe notlar](labs/33-filetime-interval-order-and-overlap/notes.tr.md) · [English notes](labs/33-filetime-interval-order-and-overlap/notes.md) · [Uygulama](labs/33-filetime-interval-order-and-overlap/lab.py)
