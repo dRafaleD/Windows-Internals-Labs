@@ -40,6 +40,7 @@ A **26-day bilingual, beginner-friendly practical series** covering Windows proc
 | 30 | FILETIME Little-Endian Record Decoding | [English](labs/30-filetime-little-endian-record-decoding/notes.md) · [Türkçe](labs/30-filetime-little-endian-record-decoding/notes.tr.md) | [lab.py](labs/30-filetime-little-endian-record-decoding/lab.py) |
 | 31 | FILETIME High/Low Word Reconstruction | [English](labs/31-filetime-high-low-word-reconstruction/notes.md) · [Türkçe](labs/31-filetime-high-low-word-reconstruction/notes.tr.md) | [lab.py](labs/31-filetime-high-low-word-reconstruction/lab.py) |
 | 32 | FILETIME Exact Deltas and Clock Ambiguity | [English](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.md) · [Türkçe](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.tr.md) | [lab.py](labs/32-filetime-exact-deltas-and-clock-ambiguity/lab.py) |
+| 33 | FILETIME Interval Order and Overlap | [English](labs/33-filetime-interval-order-and-overlap/notes.md) · [Türkçe](labs/33-filetime-interval-order-and-overlap/notes.tr.md) | [lab.py](labs/33-filetime-interval-order-and-overlap/lab.py) |
 
 ## How to study
 
@@ -78,8 +79,7 @@ Examples do not read live process memory, load DLLs, modify Registry values or c
 
 After these 15 days, continue with WinDbg, deeper PE loader mechanics, memory forensics, Win32 API and controlled ETW exercises.
 
-
 ## Latest lab
 
-- **Day 32 — FILETIME Exact Deltas and Clock Ambiguity**
-- [English notes](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.md) · [Türkçe notlar](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.tr.md) · [Python exercise](labs/32-filetime-exact-deltas-and-clock-ambiguity/lab.py)
+- **Day 33 — FILETIME Interval Order and Overlap**
+- [English notes](labs/33-filetime-interval-order-and-overlap/notes.md) · [Türkçe notlar](labs/33-filetime-interval-order-and-overlap/notes.tr.md) · [Exercise](labs/33-filetime-interval-order-and-overlap/lab.py)
