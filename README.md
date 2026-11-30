@@ -41,12 +41,13 @@ A **26-day bilingual, beginner-friendly practical series** covering Windows proc
 | 31 | FILETIME High/Low Word Reconstruction | [English](labs/31-filetime-high-low-word-reconstruction/notes.md) · [Türkçe](labs/31-filetime-high-low-word-reconstruction/notes.tr.md) | [lab.py](labs/31-filetime-high-low-word-reconstruction/lab.py) |
 | 32 | FILETIME Exact Deltas and Clock Ambiguity | [English](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.md) · [Türkçe](labs/32-filetime-exact-deltas-and-clock-ambiguity/notes.tr.md) | [lab.py](labs/32-filetime-exact-deltas-and-clock-ambiguity/lab.py) |
 | 33 | FILETIME Interval Order and Overlap | [English](labs/33-filetime-interval-order-and-overlap/notes.md) · [Türkçe](labs/33-filetime-interval-order-and-overlap/notes.tr.md) | [lab.py](labs/33-filetime-interval-order-and-overlap/lab.py) |
+| 34 | FILETIME Interval Corroboration and Conflict | [English](labs/34-filetime-interval-corroboration-and-conflict/notes.md) · [Türkçe](labs/34-filetime-interval-corroboration-and-conflict/notes.tr.md) | [lab.py](labs/34-filetime-interval-corroboration-and-conflict/lab.py) |
 
 ## How to study
 
 1. Read the notes in either language and compare the terminology.
 2. Inspect the Python script and predict its output.
-3. Run `python lab.py` and observe the assertions. Run `python test_all.py` at the repo root to smoke-check all 26 labs.
+3. Run `python lab.py` and observe the assertions. Run `python test_all.py` at the repo root to smoke-check all 34 labs.
 4. Optionally run the read-only PowerShell command on your own Windows machine.
 5. Document a false positive and a missing-evidence scenario.
 
@@ -68,7 +69,7 @@ Windows-Internals-Labs/
     │   ├── notes.md
     │   ├── notes.tr.md
     │   └── lab.py
-    └── ... (25 days with the same structure)
+    └── ... (34 days with the same structure)
 ```
 
 ## Limits and safety
@@ -81,5 +82,5 @@ After these 15 days, continue with WinDbg, deeper PE loader mechanics, memory fo
 
 ## Latest lab
 
-- **Day 33 — FILETIME Interval Order and Overlap**
-- [English notes](labs/33-filetime-interval-order-and-overlap/notes.md) · [Türkçe notlar](labs/33-filetime-interval-order-and-overlap/notes.tr.md) · [Exercise](labs/33-filetime-interval-order-and-overlap/lab.py)
+- **Day 34 — FILETIME Interval Corroboration and Conflict**
+- [English notes](labs/34-filetime-interval-corroboration-and-conflict/notes.md) · [Türkçe notlar](labs/34-filetime-interval-corroboration-and-conflict/notes.tr.md) · [Exercise](labs/34-filetime-interval-corroboration-and-conflict/lab.py) · [Regression tests](labs/34-filetime-interval-corroboration-and-conflict/test_lab.py)
