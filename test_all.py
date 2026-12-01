@@ -5,8 +5,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 paths = sorted((ROOT / "labs").glob("*/lab.py"))
-if len(paths) != 34:
-    raise SystemExit(f"Expected 34 lab.py scripts, found {len(paths)}")
+if len(paths) != 35:
+    raise SystemExit(f"Expected 35 lab.py scripts, found {len(paths)}")
 errors = []
 for path in paths:
     try:
@@ -21,4 +21,9 @@ for path, error in errors:
     print(path + ": " + error, file=sys.stderr)
 if errors:
     raise SystemExit(1)
-print("34/34 Windows Internals offline checks passed.")
+# Run the new day's regression suite in addition to the existing smoke checks.
+new_lab = ROOT / "labs" / "35-filetime-interval-width-and-precision"
+subprocess.run([sys.executable, "-m", "unittest", "-v", "test_lab.py"],
+               cwd=new_lab, timeout=15, check=True)
+
+print("35/35 Windows Internals offline checks passed.")
