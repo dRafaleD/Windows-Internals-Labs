@@ -2,7 +2,7 @@
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
-A **35-day bilingual, beginner-friendly practical series** covering Windows processes, threads, PE files, memory, Registry, access controls, Event Logs and ETW/Sysmon.
+A **36-day bilingual, beginner-friendly practical series** covering Windows processes, threads, PE files, memory, Registry, access controls, Event Logs and ETW/Sysmon.
 
 ## Labs
 
@@ -43,12 +43,13 @@ A **35-day bilingual, beginner-friendly practical series** covering Windows proc
 | 33 | FILETIME Interval Order and Overlap | [English](labs/33-filetime-interval-order-and-overlap/notes.md) · [Türkçe](labs/33-filetime-interval-order-and-overlap/notes.tr.md) | [lab.py](labs/33-filetime-interval-order-and-overlap/lab.py) |
 | 34 | FILETIME Interval Corroboration and Conflict | [English](labs/34-filetime-interval-corroboration-and-conflict/notes.md) · [Türkçe](labs/34-filetime-interval-corroboration-and-conflict/notes.tr.md) | [lab.py](labs/34-filetime-interval-corroboration-and-conflict/lab.py) |
 | 35 | FILETIME Interval Width and Precision | [English](labs/35-filetime-interval-width-and-precision/notes.md) · [Türkçe](labs/35-filetime-interval-width-and-precision/notes.tr.md) | [lab.py](labs/35-filetime-interval-width-and-precision/lab.py) |
+| 36 | FILETIME Multiple Source Interval Review | [English](labs/36-filetime-multiple-source-interval-review/notes.md) · [Türkçe](labs/36-filetime-multiple-source-interval-review/notes.tr.md) | [lab.py](labs/36-filetime-multiple-source-interval-review/lab.py) |
 
 ## How to study
 
 1. Read the notes in either language and compare the terminology.
 2. Inspect the Python script and predict its output.
-3. Run `python lab.py` and observe the assertions. Run `python test_all.py` at the repo root to smoke-check all 35 labs.
+3. Run `python lab.py` and observe the assertions. Run `python test_all.py` at the repo root to smoke-check all 36 labs.
 4. Optionally run the read-only PowerShell command on your own Windows machine.
 5. Document a false positive and a missing-evidence scenario.
 
@@ -70,7 +71,7 @@ Windows-Internals-Labs/
     │   ├── notes.md
     │   ├── notes.tr.md
     │   └── lab.py
-    └── ... (35 days with the same structure)
+    └── ... (36 days with the same structure)
 ```
 
 ## Limits and safety
@@ -83,5 +84,5 @@ After these 15 days, continue with WinDbg, deeper PE loader mechanics, memory fo
 
 ## Latest lab
 
-- **Day 35 — FILETIME Interval Width and Precision**
-- [English notes](labs/35-filetime-interval-width-and-precision/notes.md) · [Türkçe notlar](labs/35-filetime-interval-width-and-precision/notes.tr.md) · [Exercise](labs/35-filetime-interval-width-and-precision/lab.py) · [Regression tests](labs/35-filetime-interval-width-and-precision/test_lab.py)
+- **Day 36 — FILETIME Multiple Source Interval Review**
+- [English notes](labs/36-filetime-multiple-source-interval-review/notes.md) · [Türkçe notlar](labs/36-filetime-multiple-source-interval-review/notes.tr.md) · [Exercise](labs/36-filetime-multiple-source-interval-review/lab.py) · [Regression tests](labs/36-filetime-multiple-source-interval-review/test_lab.py)
