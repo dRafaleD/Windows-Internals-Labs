@@ -44,6 +44,8 @@ Windows'un iç yapısını sıfırdan tanımak için hazırlanan **26 günlük i
 | 34 | FILETIME Aralık Doğrulama ve Çelişki | [Türkçe](labs/34-filetime-interval-corroboration-and-conflict/notes.tr.md) · [English](labs/34-filetime-interval-corroboration-and-conflict/notes.md) | [lab.py](labs/34-filetime-interval-corroboration-and-conflict/lab.py) |
 | 35 | FILETIME Aralık Genişliği ve Hassasiyet | [Türkçe](labs/35-filetime-interval-width-and-precision/notes.tr.md) · [English](labs/35-filetime-interval-width-and-precision/notes.md) | [lab.py](labs/35-filetime-interval-width-and-precision/lab.py) |
 | 36 | FILETIME Çok Kaynaklı Aralık İncelemesi | [Türkçe](labs/36-filetime-multiple-source-interval-review/notes.tr.md) · [English](labs/36-filetime-multiple-source-interval-review/notes.md) | [lab.py](labs/36-filetime-multiple-source-interval-review/lab.py) |
+| 37 | FILETIME aralık çelişki çiftleri | [Türkçe](labs/37-filetime-interval-conflict-pairs/notes.tr.md) · [English](labs/37-filetime-interval-conflict-pairs/notes.md) | [lab.py](labs/37-filetime-interval-conflict-pairs/lab.py) |
+| 38 | FILETIME kaynak duyarlılığı | [Türkçe](labs/38-filetime-interval-source-sensitivity/notes.tr.md) · [English](labs/38-filetime-interval-source-sensitivity/notes.md) | [lab.py](labs/38-filetime-interval-source-sensitivity/lab.py) |
 
 ## Nasıl çalışılır?
 
@@ -84,5 +86,5 @@ Temel 15 günün ardından WinDbg, PE loader ayrıntıları, bellek adli bilişi
 
 ## En yeni lab
 
-- **Gün 36 — FILETIME Çok Kaynaklı Aralık İncelemesi**
-- [Türkçe notlar](labs/36-filetime-multiple-source-interval-review/notes.tr.md) · [English notes](labs/36-filetime-multiple-source-interval-review/notes.md) · [Uygulama](labs/36-filetime-multiple-source-interval-review/lab.py) · [Regresyon testleri](labs/36-filetime-multiple-source-interval-review/test_lab.py)
+- **Gün 38 — FILETIME kaynak duyarlılığı**
+- [Türkçe notlar](labs/38-filetime-interval-source-sensitivity/notes.tr.md) · [English notes](labs/38-filetime-interval-source-sensitivity/notes.md) · [Uygulama ve testler](labs/38-filetime-interval-source-sensitivity/lab.py)
