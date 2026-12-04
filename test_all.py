@@ -5,8 +5,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 paths = sorted((ROOT / "labs").glob("*/lab.py"))
-if len(paths) != 36:
-    raise SystemExit(f"Expected 36 lab.py scripts, found {len(paths)}")
+if len(paths) != 38:
+    raise SystemExit(f"Expected 38 lab.py scripts, found {len(paths)}")
 errors = []
 for path in paths:
     try:
@@ -31,4 +31,4 @@ latest_lab = ROOT / "labs" / "36-filetime-multiple-source-interval-review"
 subprocess.run([sys.executable, "-m", "unittest", "-v", "test_lab.py"],
                cwd=latest_lab, timeout=15, check=True)
 
-print("36/36 Windows Internals offline checks passed.")
+print("38/38 Windows Internals offline checks passed.")
